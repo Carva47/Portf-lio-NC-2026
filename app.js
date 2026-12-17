@@ -240,6 +240,8 @@
           el('span', { class: 'meta', text: `${itens.length} certificado${itens.length > 1 ? 's' : ''}${horas ? ' · ' + horas + 'h' : ''}` })),
         el('div', { class: 'ccards' }, itens.map(c => {
           const img = safeUrl(c.imagem), href = safeUrl(c.link) || safeUrl(c.ficheiro);
+          if (img) return el('a', { class: 'ccard ccard-img', href: img, target: '_blank', rel: 'noopener', title: `${c.titulo} — ${c.emissor || ''}`, 'aria-label': `Ver certificado: ${c.titulo}` },
+            el('img', { class: 'cthumb', src: img, alt: `Certificado: ${c.titulo} (${c.emissor || ''})`, loading: 'lazy', onerror: (e) => e.target.closest('a').remove() }));
           return el('div', { class: 'ccard' },
             img ? el('img', { class: 'cthumb', src: img, alt: 'Certificado ' + c.titulo, loading: 'lazy', onerror: (e) => e.target.remove() })
                 : el('div', { class: 'ccover', 'aria-hidden': 'true' },

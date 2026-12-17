@@ -197,3 +197,6 @@ img{max-width:100%;display:block}
 .ccover-h{position:absolute;right:16px;bottom:12px;font-family:var(--mono);font-size:.75rem;background:rgba(0,0,0,.35);padding:2px 9px;border-radius:99px}
 
 .ccard img.cthumb{aspect-ratio:3/2;width:auto;max-height:none;object-fit:cover;object-position:top;margin:-18px -18px 10px -14px;border:0;border-bottom:1px solid var(--line);border-radius:10px 10px 0 0;background:var(--surface-2)}
+
+.ccard.ccard-img{padding:0;gap:0;overflow:hidden;display:block}
+.ccard.ccard-img img.cthumb{margin:0;border-radius:0;border-bottom:0;width:100%;height:auto}
