@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nvuala Canvula — Dados, Reporting & Controlo de Gestão</title>
+  <meta name="description" content="Portfólio de Nvuala Carvalho Canvula: projectos de análise de dados, reporting, Power BI, SQL, SAP e certificações profissionais.">
+  <meta property="og:title" content="Nvuala Canvula — Portfólio de Dados & Reporting">
+  <meta property="og:description" content="Projectos de análise de dados, dashboards, automação de reporting e certificações.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b0f1a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%236c8cff'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3ENC%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#projectos">Saltar para o conteúdo</a>
+
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#inicio" aria-label="Início"><span class="brand-mark" id="brandMark">NC</span><span class="brand-name" id="brandName"></span></a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#competencias">Competências</a>
+        <a href="#projectos">Projectos</a>
+        <a href="#certificados">Certificados</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#conquistas">Conquistas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" id="themeBtn" aria-label="Alternar tema" title="Alternar tema">◐</button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap hero-in">
+        <p class="eyebrow" id="heroLocal"></p>
+        <h1 class="hero-title" id="heroNome"></h1>
+        <p class="hero-role" id="heroTitulo"></p>
+        <p class="hero-sum" id="heroResumo"></p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#projectos">Ver projectos</a>
+          <a class="btn" href="#contacto">Contactar</a>
+          <a class="btn ghost" id="cvBtn" href="#" hidden download>Descarregar CV</a>
+        </div>
+        <ul class="stats" id="stats" aria-label="Resumo em números"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="sobre">
+      <div class="wrap grid-2">
+        <div class="reveal">
+          <h2 class="sec-title"><span>01</span> Sobre mim</h2>
+          <div id="sobreTexto" class="prose"></div>
+        </div>
+        <aside class="card reveal" id="formacaoCard">
+          <h3 class="card-h">Formação</h3>
+          <ul class="timeline small" id="formacaoLista"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section alt" id="competencias">
+      <div class="wrap">
+        <h2 class="sec-title reveal"><span>02</span> Competências</h2>
+        <div class="skills" id="skills"></div>
+      </div>
+    </section>
+
+    <section class="section" id="projectos">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <h2 class="sec-title"><span>03</span> Projectos</h2>
+          <p class="sec-sub">Análise de dados, dashboards e automação de reporting. Organizados automaticamente por área.</p>
+        </div>
+        <div class="toolbar reveal">
+          <div class="chips" id="projChips" role="tablist" aria-label="Filtrar projectos por área"></div>
+          <label class="search"><span class="sr">Pesquisar projectos</span><input type="search" id="projSearch" placeholder="Pesquisar projectos, ferramentas…"></label>
+        </div>
+        <div class="cards" id="projGrid"></div>
+        <p class="empty" id="projEmpty" hidden>Nenhum projecto encontrado para este filtro.</p>
+      </div>
+    </section>
+
+    <section class="section alt" id="certificados">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <h2 class="sec-title"><span>04</span> Certificados</h2>
+          <p class="sec-sub">Formação contínua agrupada por área de conhecimento.</p>
+        </div>
+        <div class="toolbar reveal">
+          <div class="chips" id="certChips" role="tablist" aria-label="Filtrar certificados por área"></div>
+        </div>
+        <div id="certGroups"></div>
+        <p class="empty" id="certEmpty" hidden>Ainda não há certificados adicionados.</p>
+      </div>
+    </section>
+
+    <section class="section" id="experiencia">
+      <div class="wrap">
+        <h2 class="sec-title reveal"><span>05</span> Experiência</h2>
+        <ul class="timeline" id="expLista"></ul>
+      </div>
+    </section>
+
+    <section class="section alt contact" id="contacto">
+      <div class="wrap">
+        <h2 class="sec-title reveal"><span>06</span> Vamos conversar</h2>
+        <p class="sec-sub reveal" id="contactoTexto"></p>
+        <div class="contact-links reveal" id="contactoLinks"></div>
+      </div>
+    </section>
+  </main>
+
+  <section class="conquistas" id="conquistas" aria-labelledby="conqTitulo" hidden>
+    <div class="wrap conq-head">
+      <div>
+        <h2 class="sec-title" id="conqTitulo"><span>★</span> Conquistas</h2>
+        <p class="sec-sub">Badges, distinções e marcos da minha jornada.</p>
+      </div>
+      <button class="btn" id="conqToggle" type="button" aria-pressed="false">⏸ Pausar</button>
+    </div>
+    <div class="conq-view" id="conqView" tabindex="0" aria-label="Carrossel de conquistas">
+      <ul class="conq-track" id="conqTrack"></ul>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <span id="footerTxt"></span>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <dialog id="modal" class="modal" aria-labelledby="mTitulo">
+    <article class="modal-in">
+      <button class="icon-btn modal-x" id="modalX" aria-label="Fechar">✕</button>
+      <div id="modalBody"></div>
+    </article>
+  </dialog>
+
+  <script src="data/data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
