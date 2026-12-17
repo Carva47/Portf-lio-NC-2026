@@ -257,7 +257,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/4qjjctvz.webp"
     },
     {
       "titulo": "Ambiente de Desenvolvimento e Primeiros Passos com Python",
@@ -271,7 +271,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/scsbcv25.webp"
     },
     {
       "titulo": "Introdução ao Excel com Inteligência Artificial",
@@ -286,7 +286,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/1epals92.webp"
     },
     {
       "titulo": "Mentoria: Automatizando Decisões com Dados",
@@ -300,7 +300,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/6159tqkz.webp"
     },
     {
       "titulo": "Projecto: Ferramenta de Controle de Investimentos com Excel",
@@ -314,7 +314,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/1fwlbacs.webp"
     },
     {
       "titulo": "Trabalhando com Fórmulas no Excel",
@@ -329,7 +329,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/e7cwccsx.webp"
     },
     {
       "titulo": "Introdução a Dashboards",
@@ -343,7 +343,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/gx603jkc.webp"
     },
     {
       "titulo": "Trabalhando com Microsoft Copilot",
@@ -357,7 +357,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/8savqr44.webp"
     },
     {
       "titulo": "Utilizando Microsoft Copilot para escrever consultas SQL",
@@ -372,7 +372,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/zfedoisx.webp"
     },
     {
       "titulo": "Criando um Processo de ETL com Excel e Power Query",
@@ -388,7 +388,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/jso52zkb.webp"
     },
     {
       "titulo": "Analisando Bases de Dados com Excel e Copilot",
@@ -403,7 +403,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/7w35dv0h.webp"
     },
     {
       "titulo": "Projecto: Dashboard de Vendas do Xbox com Excel",
@@ -418,7 +418,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/jkzchriu.webp"
     },
     {
       "titulo": "Criando Dashboards com Excel",
@@ -433,7 +433,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/2lfztsgi.webp"
     },
     {
       "titulo": "Bootcamp Santander - Excel com Inteligência Artificial (2º Semestre)",
@@ -448,7 +448,7 @@ window.PORTFOLIO = {
       "descricao": "Bootcamp de 26 horas sobre análise de dados e automação em Excel com apoio de IA.",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/xn0kdbs9.webp"
     },
     {
       "titulo": "Introdução ao Excel e Power BI Dashboards com a Klabin 2026",
@@ -463,7 +463,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/cbz62ify.webp"
     },
     {
       "titulo": "Boas-vindas à Aceleração: AI Reports com Excel, GPT Agents e Claude Code",
@@ -479,7 +479,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/sxuxl1dj.webp"
     },
     {
       "titulo": "Introdução a AI Reports",
@@ -493,7 +493,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/rgcystij.webp"
     },
     {
       "titulo": "Criando Agentes de Tratamento de Dados",
@@ -508,7 +508,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/htqccyrt.webp"
     },
     {
       "titulo": "AI Reports com Excel, GPT Agents e Claude Code",
@@ -524,7 +524,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/idlvttq5.webp"
     },
     {
       "titulo": "Projecto: Dashboard da Porsche com Agentes de IA",
@@ -539,7 +539,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/kjuqkabf.webp"
     },
     {
       "titulo": "Aceleração: AI Reports com Excel, GPT Agents e Claude Code",
@@ -555,7 +555,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/nxclm9dd.webp"
     },
     {
       "titulo": "Fundamentos de IA Generativa (Universia 2026)",
@@ -569,7 +569,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/14d0uno7.webp"
     },
     {
       "titulo": "Bootcamp Universia - Primeiros Passos em Power BI",
@@ -583,7 +583,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/k3losjt3.webp"
     },
     {
       "titulo": "Potencializando Estudos e Carreira com IA (Chatbots, Copilotos e Agentes)",
@@ -599,7 +599,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/lx5ggmfo.webp"
     },
     {
       "titulo": "Aceleração Microsoft Week - AI Data Engineering",
@@ -614,7 +614,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/sex2ewwr.webp"
     },
     {
       "titulo": "Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes",
@@ -630,7 +630,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/pd7dosrl.webp"
     },
     {
       "titulo": "Introdução à Engenharia de Prompts",
@@ -644,7 +644,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/omuvyqi6.webp"
     },
     {
       "titulo": "Projecto: Treinando uma IA de Aprendizagem com NotebookLM",
@@ -658,7 +658,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/mzgjnkz3.webp"
     },
     {
       "titulo": "Introdução à Inteligência Artificial e Agentes",
@@ -673,7 +673,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/wkbxpbld.webp"
     },
     {
       "titulo": "Introdução à Análise de Dados com SQL",
@@ -687,7 +687,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/fa365a17.webp"
     },
     {
       "titulo": "Fundamentos Teóricos sobre ETL",
@@ -701,7 +701,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/lkituxaa.webp"
     },
     {
       "titulo": "Primeiros Passos com Power BI",
@@ -715,7 +715,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/tnxhgdu0.webp"
     },
     {
       "titulo": "Fundamentos de BI",
@@ -729,7 +729,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/tnutdei3.webp"
     },
     {
       "titulo": "Projecto: Análise de um Dashboard de Vendas no Power BI",
@@ -743,7 +743,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/ewb2oeuy.webp"
     },
     {
       "titulo": "Introdução à Inteligência Artificial",
@@ -757,7 +757,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/fbe6gjkn.webp"
     },
     {
       "titulo": "Fundamentos de Business Intelligence (BI)",
@@ -771,7 +771,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/dio-c.webp"
     },
     {
       "titulo": "Princípios de Desenvolvimento Colaborativo",
@@ -786,7 +786,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/dio-b.webp"
     },
     {
       "titulo": "Introdução ao Desenvolvimento Web com JavaScript",
@@ -800,7 +800,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/dio-a.webp"
     },
     {
       "titulo": "Discover — Programação Web",
@@ -818,7 +818,7 @@ window.PORTFOLIO = {
       "descricao": "Fundamentos de programação web: HTML, CSS, JavaScript, Git e GitHub.",
       "link": "https://app.rocketseat.com.br/certificates/3e8ae1b7-290f-4581-8ef3-08b7b37206b1",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/rocket.webp"
     },
     {
       "titulo": "NSE 2 Network Security Associate",
@@ -833,7 +833,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/nse2.webp"
     },
     {
       "titulo": "NSE 3 Network Security Associate",
@@ -848,7 +848,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/nse3.webp"
     },
     {
       "titulo": "Estágio formativo de Informática: Software, Hardware e Redes",
@@ -864,7 +864,7 @@ window.PORTFOLIO = {
       "descricao": "Estágio formativo de 60 horas, concluído com classificação final de 92%.",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/informatica.webp"
     },
     {
       "titulo": "Microsoft Excel com Copilot: Análise de Dados Orientada por IA",
@@ -880,7 +880,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/linkedin.webp"
     },
     {
       "titulo": "Bootcamp Power BI — Missão Zero",
@@ -894,7 +894,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/unk.webp"
     },
     {
       "titulo": "Excel",
@@ -908,7 +908,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/soa-excel.webp"
     },
     {
       "titulo": "Power BI",
@@ -922,7 +922,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/soa-powerbi.webp"
     },
     {
       "titulo": "Storytelling para Marketing Digital",
@@ -937,7 +937,7 @@ window.PORTFOLIO = {
       "descricao": "",
       "link": "",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/storytelling.webp"
     },
     {
       "titulo": "Introducing Joule Studio (Beginner)",
@@ -953,7 +953,7 @@ window.PORTFOLIO = {
       "descricao": "Joule Studio e agentes Joule Work na SAP Business AI Platform.",
       "link": "https://badger.learning.sap.com/verify/xitan-tiruk-lidod-gibil-kidid",
       "ficheiro": "",
-      "imagem": ""
+      "imagem": "assets/certificados/sap.webp"
     },
     {
       "titulo": "Visão Geral do Power BI",
@@ -1024,6 +1024,50 @@ window.PORTFOLIO = {
       "link": "",
       "ficheiro": "",
       "imagem": ""
+    },
+    {
+      "titulo": "NSE 1 Network Security Associate",
+      "emissor": "Fortinet",
+      "area": "Redes & Infraestrutura",
+      "data": "2023-07",
+      "horas": "",
+      "ferramentas": [
+        "Segurança de redes",
+        "Fortinet"
+      ],
+      "descricao": "",
+      "link": "",
+      "ficheiro": "",
+      "imagem": "assets/certificados/nse1.webp"
+    },
+    {
+      "titulo": "Fortinet Certified Fundamentals in Cybersecurity",
+      "emissor": "Fortinet",
+      "area": "Redes & Infraestrutura",
+      "data": "2023-08",
+      "horas": "",
+      "ferramentas": [
+        "Cibersegurança",
+        "Fortinet"
+      ],
+      "descricao": "",
+      "link": "",
+      "ficheiro": "",
+      "imagem": "assets/certificados/fcf.webp"
+    },
+    {
+      "titulo": "Simplifica Excel Express",
+      "emissor": "Simplifica Treinamentos",
+      "area": "Excel & Automação",
+      "data": "2022-06",
+      "horas": 10,
+      "ferramentas": [
+        "Excel"
+      ],
+      "descricao": "",
+      "link": "",
+      "ficheiro": "",
+      "imagem": "assets/certificados/simplifica.webp"
     }
   ],
   "conquistas": [
@@ -1038,7 +1082,7 @@ window.PORTFOLIO = {
     {
       "titulo": "Fortinet NSE 1 Associate",
       "emissor": "Fortinet",
-      "data": "",
+      "data": "2023-07",
       "imagem": "assets/conquistas/fortinet-nse1.webp",
       "icone": "🏅",
       "descricao": ""

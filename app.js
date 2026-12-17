@@ -241,7 +241,7 @@
         el('div', { class: 'ccards' }, itens.map(c => {
           const img = safeUrl(c.imagem), href = safeUrl(c.link) || safeUrl(c.ficheiro);
           return el('div', { class: 'ccard' },
-            img ? el('img', { src: img, alt: 'Certificado ' + c.titulo, loading: 'lazy', onerror: (e) => e.target.remove() })
+            img ? el('img', { class: 'cthumb', src: img, alt: 'Certificado ' + c.titulo, loading: 'lazy', onerror: (e) => e.target.remove() })
                 : el('div', { class: 'ccover', 'aria-hidden': 'true' },
                     el('span', { class: 'ccover-ic', text: areaIcon(area) }),
                     el('span', { class: 'ccover-k', text: 'CERTIFICADO' }),
