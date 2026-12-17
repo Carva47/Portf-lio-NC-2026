@@ -200,3 +200,6 @@ img{max-width:100%;display:block}
 
 .ccard.ccard-img{padding:0;gap:0;overflow:hidden;display:block}
 .ccard.ccard-img img.cthumb{margin:0;border-radius:0;border-bottom:0;width:100%;height:auto}
+
+/* ===== Botão de idioma ===== */
+.icon-btn.lang-btn{width:auto;min-width:44px;padding:0 12px;font-weight:700;font-size:.82rem;letter-spacing:.04em;font-family:var(--mono)}

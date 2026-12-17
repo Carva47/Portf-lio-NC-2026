@@ -16,23 +16,24 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip" href="#projectos">Saltar para o conteúdo</a>
+  <a class="skip" href="#projectos" data-i18n="skip">Saltar para o conteúdo</a>
 
   <header class="topbar" id="topbar">
     <div class="wrap topbar-in">
-      <a class="brand" href="#inicio" aria-label="Início"><span class="brand-mark" id="brandMark">NC</span><span class="brand-name" id="brandName"></span></a>
-      <nav class="nav" id="nav" aria-label="Principal">
-        <a href="#sobre">Sobre</a>
-        <a href="#competencias">Competências</a>
-        <a href="#projectos">Projectos</a>
-        <a href="#certificados">Certificados</a>
-        <a href="#experiencia">Experiência</a>
-        <a href="#conquistas">Conquistas</a>
-        <a href="#contacto">Contacto</a>
+      <a class="brand" href="#inicio" aria-label="Início" data-i18n-aria="inicio"><span class="brand-mark" id="brandMark">NC</span><span class="brand-name" id="brandName"></span></a>
+      <nav class="nav" id="nav" aria-label="Principal" data-i18n-aria="principal">
+        <a href="#sobre" data-i18n="n_sobre">Sobre</a>
+        <a href="#competencias" data-i18n="n_comp">Competências</a>
+        <a href="#projectos" data-i18n="n_proj">Projectos</a>
+        <a href="#certificados" data-i18n="n_cert">Certificados</a>
+        <a href="#experiencia" data-i18n="n_exp">Experiência</a>
+        <a href="#conquistas" data-i18n="n_conq">Conquistas</a>
+        <a href="#contacto" data-i18n="n_cont">Contacto</a>
       </nav>
       <div class="topbar-actions">
-        <button class="icon-btn" id="themeBtn" aria-label="Alternar tema" title="Alternar tema">◐</button>
-        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+        <button class="icon-btn lang-btn" id="langBtn" type="button" aria-label="Mudar para English" title="Mudar para English">EN</button>
+        <button class="icon-btn" id="themeBtn" aria-label="Alternar tema" title="Alternar tema" data-i18n-aria="tema">◐</button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Abrir menu" data-i18n-aria="menu" aria-expanded="false">☰</button>
       </div>
     </div>
   </header>
@@ -46,22 +47,22 @@
         <p class="hero-role" id="heroTitulo"></p>
         <p class="hero-sum" id="heroResumo"></p>
         <div class="hero-cta">
-          <a class="btn primary" href="#projectos">Ver projectos</a>
-          <a class="btn" href="#contacto">Contactar</a>
-          <a class="btn ghost" id="cvBtn" href="#" hidden download>Descarregar CV</a>
+          <a class="btn primary" href="#projectos" data-i18n="ver_proj">Ver projectos</a>
+          <a class="btn" href="#contacto" data-i18n="contactar">Contactar</a>
+          <a class="btn ghost" id="cvBtn" href="#" hidden download data-i18n="cv">Descarregar CV</a>
         </div>
-        <ul class="stats" id="stats" aria-label="Resumo em números"></ul>
+        <ul class="stats" id="stats" aria-label="Resumo em números" data-i18n-aria="stats"></ul>
       </div>
     </section>
 
     <section class="section" id="sobre">
       <div class="wrap grid-2">
         <div class="reveal">
-          <h2 class="sec-title"><span>01</span> Sobre mim</h2>
+          <h2 class="sec-title"><span>01</span> <span data-i18n="t_sobre">Sobre mim</span></h2>
           <div id="sobreTexto" class="prose"></div>
         </div>
         <aside class="card reveal" id="formacaoCard">
-          <h3 class="card-h">Formação</h3>
+          <h3 class="card-h" data-i18n="formacao">Formação</h3>
           <ul class="timeline small" id="formacaoLista"></ul>
         </aside>
       </div>
@@ -69,7 +70,7 @@
 
     <section class="section alt" id="competencias">
       <div class="wrap">
-        <h2 class="sec-title reveal"><span>02</span> Competências</h2>
+        <h2 class="sec-title reveal"><span>02</span> <span data-i18n="t_comp">Competências</span></h2>
         <div class="skills" id="skills"></div>
       </div>
     </section>
@@ -77,42 +78,42 @@
     <section class="section" id="projectos">
       <div class="wrap">
         <div class="sec-head reveal">
-          <h2 class="sec-title"><span>03</span> Projectos</h2>
-          <p class="sec-sub">Análise de dados, dashboards e automação de reporting. Organizados automaticamente por área.</p>
+          <h2 class="sec-title"><span>03</span> <span data-i18n="t_proj">Projectos</span></h2>
+          <p class="sec-sub" data-i18n="sub_proj">Análise de dados, dashboards e automação de reporting. Organizados automaticamente por área.</p>
         </div>
         <div class="toolbar reveal">
-          <div class="chips" id="projChips" role="tablist" aria-label="Filtrar projectos por área"></div>
-          <label class="search"><span class="sr">Pesquisar projectos</span><input type="search" id="projSearch" placeholder="Pesquisar projectos, ferramentas…"></label>
+          <div class="chips" id="projChips" role="tablist" aria-label="Filtrar projectos por área" data-i18n-aria="f_proj"></div>
+          <label class="search"><span class="sr" data-i18n="pesq">Pesquisar projectos</span><input type="search" id="projSearch" placeholder="Pesquisar projectos, ferramentas…" data-i18n-ph="pesq_ph"></label>
         </div>
         <div class="cards" id="projGrid"></div>
-        <p class="empty" id="projEmpty" hidden>Nenhum projecto encontrado para este filtro.</p>
+        <p class="empty" id="projEmpty" hidden data-i18n="vazio_proj">Nenhum projecto encontrado para este filtro.</p>
       </div>
     </section>
 
     <section class="section alt" id="certificados">
       <div class="wrap">
         <div class="sec-head reveal">
-          <h2 class="sec-title"><span>04</span> Certificados</h2>
-          <p class="sec-sub">Formação contínua agrupada por área de conhecimento.</p>
+          <h2 class="sec-title"><span>04</span> <span data-i18n="t_cert">Certificados</span></h2>
+          <p class="sec-sub" data-i18n="sub_cert">Formação contínua agrupada por área de conhecimento.</p>
         </div>
         <div class="toolbar reveal">
-          <div class="chips" id="certChips" role="tablist" aria-label="Filtrar certificados por área"></div>
+          <div class="chips" id="certChips" role="tablist" aria-label="Filtrar certificados por área" data-i18n-aria="f_cert"></div>
         </div>
         <div id="certGroups"></div>
-        <p class="empty" id="certEmpty" hidden>Ainda não há certificados adicionados.</p>
+        <p class="empty" id="certEmpty" hidden data-i18n="vazio_cert">Ainda não há certificados adicionados.</p>
       </div>
     </section>
 
     <section class="section" id="experiencia">
       <div class="wrap">
-        <h2 class="sec-title reveal"><span>05</span> Experiência</h2>
+        <h2 class="sec-title reveal"><span>05</span> <span data-i18n="t_exp">Experiência</span></h2>
         <ul class="timeline" id="expLista"></ul>
       </div>
     </section>
 
     <section class="section alt contact" id="contacto">
       <div class="wrap">
-        <h2 class="sec-title reveal"><span>06</span> Vamos conversar</h2>
+        <h2 class="sec-title reveal"><span>06</span> <span data-i18n="t_conv">Vamos conversar</span></h2>
         <p class="sec-sub reveal" id="contactoTexto"></p>
         <div class="contact-links reveal" id="contactoLinks"></div>
       </div>
@@ -122,12 +123,12 @@
   <section class="conquistas" id="conquistas" aria-labelledby="conqTitulo" hidden>
     <div class="wrap conq-head">
       <div>
-        <h2 class="sec-title" id="conqTitulo"><span>★</span> Conquistas</h2>
-        <p class="sec-sub">Badges, distinções e marcos da minha jornada.</p>
+        <h2 class="sec-title" id="conqTitulo"><span>★</span> <span data-i18n="t_conq">Conquistas</span></h2>
+        <p class="sec-sub" data-i18n="sub_conq">Badges, distinções e marcos da minha jornada.</p>
       </div>
       <button class="btn" id="conqToggle" type="button" aria-pressed="false">⏸ Pausar</button>
     </div>
-    <div class="conq-view" id="conqView" tabindex="0" aria-label="Carrossel de conquistas">
+    <div class="conq-view" id="conqView" tabindex="0" aria-label="Carrossel de conquistas" data-i18n-aria="carrossel">
       <ul class="conq-track" id="conqTrack"></ul>
     </div>
   </section>
@@ -135,18 +136,19 @@
   <footer class="footer">
     <div class="wrap footer-in">
       <span id="footerTxt"></span>
-      <a href="#inicio">Voltar ao topo ↑</a>
+      <a href="#inicio" data-i18n="topo">Voltar ao topo ↑</a>
     </div>
   </footer>
 
   <dialog id="modal" class="modal" aria-labelledby="mTitulo">
     <article class="modal-in">
-      <button class="icon-btn modal-x" id="modalX" aria-label="Fechar">✕</button>
+      <button class="icon-btn modal-x" id="modalX" aria-label="Fechar" data-i18n-aria="fechar">✕</button>
       <div id="modalBody"></div>
     </article>
   </dialog>
 
   <script src="data/data.js"></script>
+  <script src="data/data.en.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
