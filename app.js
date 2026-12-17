@@ -241,7 +241,12 @@
         el('div', { class: 'ccards' }, itens.map(c => {
           const img = safeUrl(c.imagem), href = safeUrl(c.link) || safeUrl(c.ficheiro);
           return el('div', { class: 'ccard' },
-            img ? el('img', { src: img, alt: 'Certificado ' + c.titulo, loading: 'lazy', onerror: (e) => e.target.remove() }) : null,
+            img ? el('img', { src: img, alt: 'Certificado ' + c.titulo, loading: 'lazy', onerror: (e) => e.target.remove() })
+                : el('div', { class: 'ccover', 'aria-hidden': 'true' },
+                    el('span', { class: 'ccover-ic', text: areaIcon(area) }),
+                    el('span', { class: 'ccover-k', text: 'CERTIFICADO' }),
+                    el('span', { class: 'ccover-i', text: c.emissor || '' }),
+                    c.horas ? el('span', { class: 'ccover-h', text: c.horas + 'h' }) : null),
             el('h4', { text: c.titulo }),
             el('div', { class: 'iss', text: c.emissor || '' }),
             el('div', { class: 'meta', text: [fmtData(c.data), c.horas ? c.horas + 'h' : ''].filter(Boolean).join(' · ') }),

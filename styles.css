@@ -187,3 +187,11 @@ img{max-width:100%;display:block}
 .conq-txt small{font-size:.78rem;color:var(--muted);line-height:1.4}
 @media (prefers-reduced-motion:reduce){.conq-view{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.conq-track{animation:none}}
 @media (max-width:860px){.conq{width:260px}}
+
+/* ===== Certificados visuais ===== */
+.ccover{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;min-height:112px;margin:-18px -18px 10px -14px;padding:14px 16px;border-radius:10px 10px 0 0;color:#fff;background:linear-gradient(135deg,color-mix(in srgb,var(--hue) 85%,#000),color-mix(in srgb,var(--hue) 45%,#0b0f1a))}
+.ccover::before{content:"";position:absolute;inset:6px;border:1px solid rgba(255,255,255,.35);border-radius:8px;pointer-events:none}
+.ccover-ic{position:absolute;right:14px;top:6px;font-size:3.2rem;opacity:.28;line-height:1}
+.ccover-k{font-family:var(--mono);font-size:.68rem;letter-spacing:.22em;opacity:.85}
+.ccover-i{font-weight:700;font-size:.98rem;line-height:1.25;max-width:80%}
+.ccover-h{position:absolute;right:16px;bottom:12px;font-family:var(--mono);font-size:.75rem;background:rgba(0,0,0,.35);padding:2px 9px;border-radius:99px}
