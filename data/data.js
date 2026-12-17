@@ -14,65 +14,104 @@
 window.PORTFOLIO = {
   "perfil": {
     "nome": "Nvuala Carvalho Canvula",
-    "titulo": "Data Master & Técnico de Controlo de Gestão",
+    "titulo": "Analista de Dados & Business Intelligence | Dados Mestres | Controlo de Gestão",
     "localizacao": "Luanda, Angola",
-    "resumo": "Transformo dados em decisões: reporting financeiro, KPIs, dashboards e automação de processos com SAP, Excel, Power BI e SQL.",
+    "resumo": "Transformo dados em decisões: validação de dados empresariais, reporting de gestão, dashboards e automação com SAP, Excel, Power Query e Power BI.",
     "sobre": [
-      "Sou Engenheiro Informático e trabalho como Data Master e Técnico de Controlo de Gestão no Grupo TBA – Top Brands Angola, onde garanto a qualidade da informação e o reporting que apoia as chefias na tomada de decisão.",
-      "A minha abordagem junta governança de dados, rigor financeiro e automação: padronizo dados mestres, valido margens, CMV e receita, e construo relatórios que poupam tempo e reduzem erros.",
-      "Fora do trabalho, sou analista da comunidade CLAS (Clube de Leitura do Artigo Semanal), com mais de 400 membros em Angola, onde aplico análise de dados à gestão de uma comunidade."
+      "Licenciado em Engenharia Informática, trabalho no Grupo TBA – Top Brands Angola como Técnico de Dados Mestres e Controlo de Gestão: validação e reconciliação de dados, inventários, análise de divergências e reports de gestão para directores e unidades de negócio.",
+      "A minha abordagem junta qualidade e governação dos dados, rigor operacional e automação. Substituí, por exemplo, uma preparação manual em Excel por uma solução em Power BI, reduzindo o tempo de preparação de 30+ para menos de 10 minutos por execução.",
+      "Complemento o percurso com formação em Excel e Power BI (Updata, Consultoria GAR), docência em programação, gestão da comunidade CLAS e desenvolvimento Web."
     ],
-    "email": "",
-    "linkedin": "",
+    "email": "nvualacanvula@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/nvuala-carvalho",
     "github": "https://github.com/Carva47",
     "whatsapp": "",
     "cv": "",
     "competencias": {
       "Análise & BI": [
         "Power BI",
-        "DAX",
-        "KPIs",
-        "Storytelling com dados",
-        "Dashboards executivos"
+        "Modelação e visualização de dados",
+        "Reporting de gestão",
+        "Microsoft Fabric"
       ],
       "Dados & Sistemas": [
-        "SQL",
-        "SAP",
         "Excel avançado",
         "Power Query",
-        "Governança de dados"
+        "SQL e MySQL",
+        "SAP MM (MM42, MM46, MIGO, ME22N)",
+        "SIGAV",
+        "Python"
       ],
-      "Finanças & Gestão": [
+      "Dados Mestres & Gestão": [
+        "Validação e reconciliação de dados",
+        "Inventários e divergências",
         "Controlo de gestão",
-        "Reporting financeiro",
-        "Margem & CMV",
-        "Coordenação entre departamentos"
+        "Governação de dados"
+      ],
+      "Web, Design & IA": [
+        "HTML, CSS, JavaScript",
+        "Figma",
+        "Ferramentas de IA"
       ]
     },
     "formacao": [
       {
         "curso": "Licenciatura em Engenharia Informática",
-        "instituicao": "ISPIL — Luanda",
-        "periodo": "Concluída em 2023/2024"
+        "instituicao": "ISPIL — Instituto Superior Politécnico Intercontinental de Luanda",
+        "periodo": "2019 – 2025"
       }
     ],
     "experiencia": [
       {
-        "cargo": "Data Master & Técnico de Controlo de Gestão",
+        "cargo": "Técnico de Dados Mestres e Controlo de Gestão",
         "empresa": "Grupo TBA – Top Brands Angola",
-        "periodo": "Actual",
+        "periodo": "Mar 2025 – Presente",
         "pontos": [
-          "Gestão e qualidade dos dados mestres e governança de dados.",
-          "Monitorização de KPIs e produção de reporting financeiro para as chefias.",
-          "Coordenação transversal com vários departamentos."
+          "Conferência de movimentos intragrupo, análise de diferenças e acompanhamento de regularizações.",
+          "Validação de divergências em Pedidos Máquina e entre valores facturados e entradas de mercadorias (MIGO).",
+          "Tratamento, validação e encerramento de inventários: stock físico vs. contabilístico.",
+          "Reports diários e semanais (Retalho, Flash Diário, Velodis, ASK4…) com consistência entre MAXI, SAP e SIGAV.",
+          "Projecto ASK4: solução em Power BI (SIGAV + Excel) que cortou a preparação de 30+ min para menos de 10 min."
         ]
       },
       {
-        "cargo": "Analista da comunidade",
+        "cargo": "Gestor e Analista de Comunidade",
         "empresa": "CLAS — Clube de Leitura do Artigo Semanal",
-        "periodo": "Voluntariado",
+        "periodo": "Final de 2025 – Presente",
         "pontos": [
-          "Sistema de gestão e análise de membros (400+) em Google Workspace."
+          "Gestão da comunidade e análise de participação e indicadores de actividade dos membros."
+        ]
+      },
+      {
+        "cargo": "Formador de Excel e Power BI",
+        "empresa": "Updata",
+        "periodo": "2025 – Presente",
+        "pontos": [
+          "Formação em Excel (básico a avançado) e Power BI, com foco em competências práticas de análise de dados."
+        ]
+      },
+      {
+        "cargo": "Formador de Excel, básico ao avançado",
+        "empresa": "Consultoria GAR",
+        "periodo": "2025 – 2026",
+        "pontos": [
+          "Formação prática em Excel e ferramentas de produtividade e análise de dados."
+        ]
+      },
+      {
+        "cargo": "Professor de Técnicas de Linguagens de Programação",
+        "empresa": "Instituto Técnico de Cacuaco Carolina Lau",
+        "periodo": "2024 – 2025",
+        "pontos": [
+          "Docência e acompanhamento do desenvolvimento técnico dos alunos."
+        ]
+      },
+      {
+        "cargo": "Técnico de TI e Formador de Excel",
+        "empresa": "Daniel Sapateiro Business School and Executive Consulting",
+        "periodo": "2022 – 2023",
+        "pontos": [
+          "Apoio técnico, formação em Excel e contacto com SAP para análise e gestão de dados."
         ]
       }
     ]
@@ -123,16 +162,18 @@ window.PORTFOLIO = {
   },
   "projectos": [
     {
-      "titulo": "Automação do reporting mensal de MBM (Margem Bruta de Mercadoria)",
-      "area": "Controlo de Gestão & Finanças",
-      "descricao": "Automação do processo mensal de reporting da margem bruta, reduzindo trabalho manual e erros de consolidação.",
-      "resultado": "Menos tempo de fecho mensal e maior fiabilidade dos números apresentados às chefias.",
+      "titulo": "Reporting ASK4 em Power BI",
+      "area": "Business Intelligence & Dashboards",
+      "descricao": "Solução de BI em Power BI, integrando dados do SIGAV e Excel, que substituiu uma preparação manual com várias operações em Excel.",
+      "resultado": "Tempo de preparação reduzido de 30+ minutos para menos de 10 por execução.",
       "ferramentas": [
+        "Power BI",
+        "Power Query",
         "Excel",
-        "SAP",
-        "Power Query"
+        "SIGAV",
+        "SAP"
       ],
-      "ano": 2026,
+      "ano": 2025,
       "link": "",
       "imagem": "",
       "destaque": true
@@ -140,14 +181,15 @@ window.PORTFOLIO = {
     {
       "titulo": "Relatórios diários automatizados para as chefias",
       "area": "",
-      "descricao": "Extracção do SAP e validação automática de margem, CMV e receita para os relatórios diários enviados à gestão.",
-      "resultado": "Relatórios consistentes, validados e entregues mais cedo.",
+      "descricao": "Preparação e validação de reports diários e semanais para chefias e unidades de negócio, com conferência entre MAXI, SAP e SIGAV.",
+      "resultado": "Informação consistente e validada para a gestão.",
       "ferramentas": [
         "SAP",
         "Excel",
+        "SIGAV",
         "Validação de dados"
       ],
-      "ano": 2026,
+      "ano": 2025,
       "link": "",
       "imagem": "",
       "destaque": true
@@ -155,15 +197,30 @@ window.PORTFOLIO = {
     {
       "titulo": "Sistema de gestão e analytics de membros do CLAS",
       "area": "Business Intelligence & Dashboards",
-      "descricao": "Sistema construído em Google Workspace para gerir e analisar mais de 400 membros de uma comunidade de leitura.",
+      "descricao": "Gestão e análise da participação e dos indicadores de actividade dos membros da comunidade CLAS.",
       "resultado": "Visão consolidada de participação e crescimento da comunidade.",
       "ferramentas": [
-        "Google Sheets",
-        "Apps Script",
-        "Looker Studio"
+        "Google Workspace",
+        "Análise de indicadores"
+      ],
+      "ano": 2025,
+      "link": "",
+      "imagem": "",
+      "destaque": false
+    },
+    {
+      "titulo": "Nkela Studios — website de estúdio fotográfico",
+      "area": "Desenvolvimento Web",
+      "descricao": "Desenvolvimento individual do website de um estúdio fotográfico em HTML, CSS e JavaScript, com apoio de ferramentas de IA.",
+      "resultado": "",
+      "ferramentas": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "IA"
       ],
       "ano": 2026,
-      "link": "",
+      "link": "https://github.com/Carva47",
       "imagem": "",
       "destaque": false
     }
@@ -882,7 +939,7 @@ window.PORTFOLIO = {
     {
       "titulo": "Licenciatura em Engenharia Informática",
       "emissor": "ISPIL",
-      "data": "2024",
+      "data": "2025",
       "imagem": "",
       "icone": "🎓",
       "descricao": ""
